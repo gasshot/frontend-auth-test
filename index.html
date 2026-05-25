@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>회원 API 테스트</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>회원 API 테스트 페이지</h1>
+        <p>회원가입, 로그인, 내 정보 확인 기능을 테스트합니다.</p>
+      </header>
+
+      <section class="server-box">
+        <h2>서버 주소</h2>
+        <p class="desc">이 프론트엔드는 아래 Render 서버와 연결됩니다.</p>
+        <pre>https://portfolio-auth-server.onrender.com</pre>
+      </section>
+
+      <section class="card">
+        <h2>기능 선택</h2>
+        <p class="desc">테스트할 기능을 선택하십시오.</p>
+
+        <div class="menu-list">
+          <a href="./register.html" class="menu-btn">회원가입</a>
+          <a href="./login.html" class="menu-btn">로그인</a>
+          <a href="./me.html" class="menu-btn">내 정보 확인</a>
+        </div>
+      </section>
+
+      <section class="result-card">
+        <h2>사용 순서</h2>
+
+        <ol>
+          <li>회원가입 페이지에서 계정을 만듭니다.</li>
+          <li>로그인 페이지에서 로그인합니다.</li>
+          <li>로그인 성공 후 브라우저에 토큰이 저장됩니다.</li>
+          <li>내 정보 확인 페이지에서 저장된 토큰으로 정보를 가져옵니다.</li>
+        </ol>
+      </section>
+    </div>
+  </body>
+</html>

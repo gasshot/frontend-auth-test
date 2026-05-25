@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>회원가입</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>회원가입</h1>
+        <p>새로운 계정을 생성합니다.</p>
+      </header>
+
+      <section class="card">
+        <h2>회원가입 정보 입력</h2>
+
+        <input id="registerUsername" type="text" placeholder="아이디" />
+        <input id="registerPassword" type="password" placeholder="비밀번호" />
+        <input id="registerName" type="text" placeholder="이름" />
+
+        <button id="registerBtn">회원가입</button>
+      </section>
+
+      <section class="result-card">
+        <h2>결과 출력</h2>
+        <pre id="resultBox">아직 요청하지 않았습니다.</pre>
+      </section>
+
+      <nav class="nav">
+        <a href="./index.html">메인으로</a>
+        <a href="./login.html">로그인으로</a>
+      </nav>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
